@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nama Perusahaan - Profil</title>
+  <meta name="description" content="Profil perusahaan, layanan, portofolio, dan kontak." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Nama Perusahaan</h1>
+      <p class="tag">Solusi profesional untuk kebutuhan Anda — Jasa & Konstruksi</p>
+      <a class="cta" href="#contact">Hubungi Kami</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about">
+      <h2>Tentang Kami</h2>
+      <p>Kami adalah perusahaan yang bergerak di bidang konstruksi dan jasa profesional. Dengan pengalaman puluhan proyek, kami memberikan kualitas dan komitmen yang tinggi.</p>
+      <ul>
+        <li>Visi: Menjadi mitra terpercaya</li>
+        <li>Misi: Menyediakan layanan berkualitas dan tepat waktu</li>
+      </ul>
+    </section>
+
+    <section id="services">
+      <h2>Layanan</h2>
+      <div class="grid">
+        <div class="card"><h3>Jasa Audit</h3><p>Audit laporan keuangan dan kepatuhan.</p></div>
+        <div class="card"><h3>Konstruksi</h3><p>Pengerjaan proyek sipil dan konstruksi bangunan.</p></div>
+        <div class="card"><h3>Konsultasi</h3><p>Konsultasi teknis dan manajemen proyek.</p></div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portofolio</h2>
+      <p>Contoh proyek yang pernah kami tangani.</p>
+      <div class="grid">
+        <div class="card small">Proyek A</div>
+        <div class="card small">Proyek B</div>
+        <div class="card small">Proyek C</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Kontak</h2>
+      <p>Alamat: Jalan Contoh No.1, Kota</p>
+      <p>Telp/WA: +62 812-3456-7890</p>
+      <p>Email: info@perusahaan.com</p>
+      <form action="mailto:info@perusahaan.com" method="post" enctype="text/plain">
+        <label>Nama<br/><input type="text" name="Nama" required></label><br/>
+        <label>Email<br/><input type="email" name="Email" required></label><br/>
+        <label>Pesan<br/><textarea name="Pesan" rows="4" required></textarea></label><br/>
+        <button type="submit">Kirim</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Nama Perusahaan. All rights reserved.</p>
+    </div>
+  </footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
